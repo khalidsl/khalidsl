@@ -4,7 +4,6 @@
 
 Étudiant en **Master Big Data et Intelligence Artificielle** à la FSA Taroudant (Université Ibn Zohr), après une **Licence en Génie Logiciel**. Je développe des applications web et mobiles et j’explore l’IA et la donnée pour répondre à des problèmes concrets.
 
-- 🎯 **Objectif :** stage PFE à partir de février 2027 en Data Engineering, IA ou développement Full-Stack
 - 📍 **Localisation :** Agadir, Maroc
 - 🌍 **Langues :** arabe, français, anglais
 
