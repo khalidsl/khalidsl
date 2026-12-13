@@ -55,6 +55,12 @@
 
 ## 📫 Me contacter
 
-[<img src="https://img.shields.io/badge/LinkedIn-Khalid%20Salhi-blue?logo=linkedin" alt="LinkedIn">](https://www.linkedin.com/in/khalid-salhi-8a1500255)
-[<img src="https://img.shields.io/badge/GitHub-khalidsl-black?logo=github" alt="GitHub">](https://github.com/khalidsl)
-[Email](mailto:khalidsalhi796@gmail.com)
+<a href="https://www.linkedin.com/in/khalid-salhi-8a1500255">
+  <img src="https://img.shields.io/badge/LinkedIn-Khalid%20Salhi-blue?logo=linkedin" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://github.com/khalidsl">
+  <img src="https://img.shields.io/badge/GitHub-khalidsl-black?logo=github" alt="GitHub">
+</a>
+&nbsp;
+<a href="mailto:khalidsalhi796@gmail.com">Email</a>
