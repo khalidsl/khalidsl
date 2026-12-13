@@ -53,8 +53,8 @@
 - **Orange Digital Center (2025) :** Front-End, applications mobiles, scripting de systèmes automatisés, AWS, React.js, GitLab CI/CD et IoT
 - **Hackathons :** NASA Space Apps Challenge (2026) et Trae AI IDE: Zero Limits Hackathon
 
-## 📫 Me retrouver
+## 📫 Me contacter
 
-[LinkedIn](https://www.linkedin.com/in/khalid-salhi-8a1500255) ·
-[GitHub](https://github.com/khalidsl) ·
+[<img src="https://img.shields.io/badge/LinkedIn-Khalid%20Salhi-blue?logo=linkedin" alt="LinkedIn">](https://www.linkedin.com/in/khalid-salhi-8a1500255)
+[<img src="https://img.shields.io/badge/GitHub-khalidsl-black?logo=github" alt="GitHub">](https://github.com/khalidsl)
 [Email](mailto:khalidsalhi796@gmail.com)
