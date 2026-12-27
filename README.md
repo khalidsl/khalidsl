@@ -1,6 +1,9 @@
 <h1 align="center">Khalid Salhi</h1>
 <p align="center"><strong>Data Engineering · AI & Machine Learning · Full-Stack Development</strong></p>
 <p align="center">
+  <img src="assets/data-in-motion.svg" alt="Data in motion: ingest, process, learn and serve" width="100%" />
+</p>
+<p align="center">
   M2 Big Data &amp; Artificial Intelligence · Ibn Zohr University<br>
   📍 Agadir, Morocco · Open to final-year internships (PFE) from February 2027
 </p>
