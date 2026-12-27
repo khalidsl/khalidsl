@@ -1,66 +1,62 @@
-# 👋 Salut, moi c’est Khalid Salhi
+<h1 align="center">Khalid Salhi</h1>
+<p align="center"><strong>Data Engineering · AI & Machine Learning · Full-Stack Development</strong></p>
+<p align="center">
+  M2 Big Data &amp; Artificial Intelligence · Ibn Zohr University<br>
+  📍 Agadir, Morocco · Open to final-year internships (PFE) from February 2027
+</p>
+<p align="center">
+  <a href="https://deep-learning-projects-one.vercel.app/">Computer Vision Demo</a> ·
+  <a href="https://www.linkedin.com/in/khalid-salhi-8a1500255/">LinkedIn</a> ·
+  <a href="mailto:khalidsalhi796@gmail.com">Email</a>
+</p>
 
-### Développeur Full-Stack | Big Data & Intelligence Artificielle
+## 👋 About me
 
-Étudiant en **Master Big Data et Intelligence Artificielle** à la FSA Taroudant (Université Ibn Zohr), après une **Licence en Génie Logiciel**. Je développe des applications web et mobiles et j’explore l’IA et la donnée pour répondre à des problèmes concrets.
+I am a final-year Master's student in Big Data and Artificial Intelligence at the Faculté des Sciences Appliquées de Taroudant, Université Ibn Zohr, with a Bachelor's degree in Software Engineering. I build data pipelines, train and evaluate machine learning models, and integrate them into applications through APIs. I am looking for a PFE internship in Data Engineering, AI or Machine Learning, ideally in Agadir or Rabat.
 
-- 📍 **Localisation :** Agadir, Maroc
-- 🌍 **Langues :** arabe, français, anglais
+## 🚀 Selected projects
 
----
+| Project | What I built / explored | Technologies | Links |
+| --- | --- | --- | --- |
+| **Deep Learning Projects** | Academic platform for plant disease classification and waste sorting, with image uploads and camera-based inference | Python, PyTorch, TensorFlow/Keras, FastAPI, React | [Code](https://github.com/khalidsl/deep-learning-projects) · [Demo](https://deep-learning-projects-one.vercel.app/) |
+| **Waste Classification API** | CNN inference service for nine waste categories, with health and prediction endpoints and CORS configuration | Python, FastAPI, Keras | [API repository](https://github.com/khalidsl/waste-model-api) |
+| **Smart Grid Predictive Analytics** | Academic streaming architecture for SCADA and weather data; comparison of LSTM and Transformer forecasting approaches | Kafka, Spark Structured Streaming, Python, Deep Learning | Academic prototype |
+| **SentimentCommerce** | Academic e-commerce simulator and review processing pipeline, from raw data to sentiment analysis and analytics | Airflow, Spark, Parquet, MinIO, Hugging Face, FastAPI | Academic prototype |
+| **DevOps pipeline** | Assessment project with shell scripting, containerization, CI/CD and monitoring; MLflow example | Docker, GitHub Actions, Linux, Grafana Loki, MLflow | [Repository](https://github.com/khalidsl/devops-intern-final) |
 
-## 🤖 IA, vision par ordinateur & Big Data
+### Computer vision in practice
 
-- **Maladies des plantes — PlantVillage :** modèle **ViT-B/16** évalué sur 38 classes. Résultats sur le jeu de test : **97,72 % d’accuracy** et **96,77 % de F1 macro**. Ces métriques ne garantissent pas les mêmes performances en conditions agricoles réelles.  
-  [Voir le projet](https://github.com/khalidsl/deep-learning-projects)
+- **PlantVillage:** ViT-B/16, evaluated on 38 classes; **97.72% accuracy** and **96.77% macro F1** on the test set. These are academic test-set results, not validation in real agricultural conditions.
+- **Waste sorting:** CNN demonstrator for nine classes. The web interface sends individual images to the inference API rather than uploading an entire video stream.
+- **TechNovate Hackathon 2026 (Blue Tech):** team prototype of an autonomous catamaran designed to detect and locate floating waste and assist collection. Further field validation is needed.
 
-- **Tri intelligent des déchets :** démonstrateur CNN qui classe les images dans neuf catégories.  
-  [Voir le projet](https://github.com/khalidsl/deep-learning-projects)
+## 🛠️ Technical toolkit
 
-- **Smart Grids — stabilité du réseau électrique :** projet de recherche et de prototypage autour des flux SCADA et météo. Architecture Big Data en streaming avec **Kafka** et **Spark Structured Streaming**, et comparaison de modèles **LSTM** et **Transformers** pour la prévision de charge.
+| Area | Technologies |
+| --- | --- |
+| Data Engineering | Python, SQL, Apache Kafka, Apache Spark, Apache Airflow, Parquet, MinIO |
+| AI & Machine Learning | PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face, CNN, ViT, LSTM |
+| APIs & Databases | FastAPI, Node.js, Express.js, MongoDB, Firebase |
+| Web & Mobile | React.js, Next.js, TypeScript, Flutter, Dart |
+| Tools & DevOps | Git, GitHub, Docker, GitHub Actions, GitLab CI/CD, Linux, Grafana |
 
-- **SentimentCommerce :** simulateur e-commerce avec pipeline **Bronze / Silver / Gold**, **Spark**, **Parquet**, **MinIO**, classification de sentiments avec **Hugging Face** et orchestration par **Apache Airflow**.
+## 💼 Experience
 
-## 🚀 Projets web & mobile
+**Full-Stack Developer Intern · GhaythApp** (August–November 2025, Agadir)
 
-- **Tifaout Auto :** plateforme e-commerce multilingue (français, anglais, arabe), avec back-office. [Visiter le site](https://tifaoutauto.ma/).
-- **Vote électronique :** authentification JWT et OTP/2FA, avec vérification des transactions inspirée de la blockchain. [Voir le code](https://github.com/khalidsl/PFE).
-- **VisitMi / Cultura :** application touristique mobile pour Agadir, réalisée avec **Flutter** et **Firebase**.
+Worked on React interfaces, MongoDB data models, payment interface integration, UML documentation, and collaborative development using GitHub, Jira and Docker.
 
-## 🛠️ Compétences techniques
+Other web and mobile projects: [Tifaout Auto](https://tifaoutauto.ma/), a multilingual automotive e-commerce platform; VisitMi / Cultura, a Flutter tourism application for Agadir; and an academic secure e-voting web prototype.
 
-- **Frontend :** React.js, Next.js, TypeScript, Tailwind CSS
-- **Mobile :** Flutter
-- **Backend :** Node.js, Express, FastAPI
-- **Bases de données :** MongoDB, Firebase
-- **IA & vision :** Python, PyTorch, TensorFlow / Keras, CNN, ViT, LSTM, Hugging Face
-- **Big Data :** Apache Kafka, Apache Spark, Apache Airflow
-- **DevOps :** Docker, AWS, GitHub Actions, GitLab CI/CD
+## 🎓 Education & activities
 
-## 💼 Expérience
+- **Master's in Big Data & Artificial Intelligence** — FSA Taroudant, Université Ibn Zohr, 2025–2027 (in progress).
+- **Bachelor's in Software Engineering** — Université Ibn Zohr, 2025.
+- Orange Digital Center training (2025): React, mobile development, automation scripting, AWS, GitLab CI/CD and IoT.
+- TechNovate Hackathon (Blue Tech, 2026), NASA Space Apps Challenge (2026), Trae AI IDE: Zero Limits.
 
-**Stage Full-Stack MERN — GhaythApp**
+## 🇫🇷 En bref
 
-- Développement d’interfaces React et conception de modèles de données MongoDB.
-- Intégration du module de paiement et amélioration de l’expérience utilisateur.
-- Rédaction de documentation UML.
-- Travail Agile avec GitHub et Jira, et participation aux pipelines CI/CD avec Docker et GitHub Actions.
+Étudiant en M2 Big Data et IA, je recherche un stage PFE dès février 2027 en Data Engineering, Machine Learning ou IA appliquée. Mes projets académiques couvrent les pipelines Kafka/Spark, l'orchestration Airflow, la vision par ordinateur et l'intégration de modèles à des API. Le développement Full-Stack complète ce profil.
 
-## 🎓 Formation, certifications & hackathons
-
-- **Master Big Data et Intelligence Artificielle** — M1 validé, M2 en cours (2025–2027), FSA Taroudant, Université Ibn Zohr
-- **Licence en Génie Logiciel** (2025) — Université Ibn Zohr
-- **Orange Digital Center (2025) :** Front-End, applications mobiles, scripting de systèmes automatisés, AWS, React.js, GitLab CI/CD et IoT
-- **Hackathons :** NASA Space Apps Challenge (2026) et Trae AI IDE: Zero Limits Hackathon
-
-## 📫 Me contacter
-
-<a href="https://www.linkedin.com/in/khalid-salhi-8a1500255">
-  <img src="https://img.shields.io/badge/LinkedIn-Khalid%20Salhi-blue?logo=linkedin" alt="LinkedIn">
-</a>
-&nbsp;
-<a href="https://github.com/khalidsl">
-  <img src="https://img.shields.io/badge/GitHub-khalidsl-black?logo=github" alt="GitHub">
-</a>
-&nbsp;
-<a href="mailto:khalidsalhi796@gmail.com">Email</a>
+**Langues :** arabe (langue maternelle), français et anglais.
