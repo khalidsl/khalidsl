@@ -27,6 +27,8 @@ I am a final-year Master's student in Big Data and Artificial Intelligence at th
 | **SentimentCommerce** | Academic e-commerce simulator and review processing pipeline, from raw data to sentiment analysis and analytics | Airflow, Spark, Parquet, MinIO, Hugging Face, FastAPI | Academic prototype |
 | **DevOps pipeline** | Assessment project with shell scripting, containerization, CI/CD and monitoring; MLflow example | Docker, GitHub Actions, Linux, Grafana Loki, MLflow | [Repository](https://github.com/khalidsl/devops-intern-final) |
 
+**Also explore:** [Classical Image Segmentation](https://github.com/khalidsl/ProjetVisionParOrd-) (OpenCV, scikit-image) · [Release Note Sculptor](https://github.com/khalidsl/anna-release-sculptor) (React, simulated AI workflow and human review).
+
 ### Computer vision in practice
 
 - **PlantVillage:** ViT-B/16, evaluated on 38 classes; **97.72% accuracy** and **96.77% macro F1** on the test set. These are academic test-set results, not validation in real agricultural conditions.
