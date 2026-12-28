@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-labelledby="title desc">
+  <title id="title">Khalid Salhi — Data Engineering, AI and Full-Stack</title>
+  <desc id="desc">A dark navy and teal portfolio banner. Raw events are streamed into pipelines, learned by models, and delivered as applications.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08121f"/><stop offset=".5" stop-color="#101e30"/><stop offset="1" stop-color="#103646"/></linearGradient>
+    <radialGradient id="light" cx=".75" cy=".48" r=".65"><stop stop-color="#1dddbb" stop-opacity=".13"/><stop offset="1" stop-color="#1dddbb" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent"><stop stop-color="#38e6ba"/><stop offset=".65" stop-color="#56dafa"/><stop offset="1" stop-color="#a3b1ff"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152a3d"/><stop offset="1" stop-color="#0c1c2b"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#bfd8e6" opacity=".12"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="324" rx="20"/></clipPath>
+    <style>
+      text {font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+      .flow {stroke-dasharray:5 8;animation:move 2.5s linear infinite}
+      .pulse {animation:pulse 3.2s ease-in-out infinite}
+      .delay {animation-delay:-1.6s}
+      @keyframes move {to {stroke-dashoffset:-26}}
+      @keyframes pulse {0%,100% {opacity:.48} 50% {opacity:1}}
+      @media (prefers-reduced-motion:reduce) {.flow,.pulse {animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="326" fill="url(#bg)"/>
+    <rect width="1000" height="326" fill="url(#light)"/>
+    <rect x="532" width="468" height="326" fill="url(#dots)"/>
+    <path d="M0 324H1000" stroke="url(#accent)" stroke-width="4"/>
+    <path d="M525 35V291" stroke="#9ac8d1" stroke-opacity=".16"/>
+    <g transform="translate(35 32)">
+      <rect width="35" height="35" rx="9" fill="#143a43" stroke="#38e6ba" stroke-opacity=".5"/>
+      <path d="M12 11 6 17.5 12 24M23 11l6 6.5-6 6.5M20 10l-5 15" stroke="#6cf1d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="49" y="23" fill="#76e8ce" font-size="13" font-weight="650" letter-spacing="2">DATA · INTELLIGENCE · ENGINEERING</text>
+    </g>
+    <text x="35" y="127" font-size="57" font-weight="800" letter-spacing="-2.3" fill="#f2f8fc">Khalid Salhi</text>
+    <rect x="37" y="144" width="75" height="4" rx="2" fill="url(#accent)"/>
+    <text x="36" y="184" font-size="25" font-weight="650" fill="#79ead2">Big Data &amp; Artificial Intelligence</text>
+    <text x="36" y="215" font-size="22" font-weight="500" fill="#c4d6e6">Full-Stack Development</text>
+    <text x="37" y="258" font-size="16" fill="#a9becf">From raw data to useful applications.</text>
+    <g transform="translate(37 277)">
+      <circle cx="4" cy="6" r="3.5" fill="#52e5b9" class="pulse"/>
+      <text x="16" y="11" font-size="14" font-weight="550" fill="#c9dae6">Agadir, Morocco</text>
+    </g>
+
+    <g transform="translate(552 32)">
+      <text y="17" fill="#d9e6ef" font-size="17" font-weight="650">From data to impact</text>
+      <rect x="0" y="35" width="414" height="228" rx="15" fill="#091623" fill-opacity=".85" stroke="#78bfc7" stroke-opacity=".27"/>
+      <path d="M28 61H386" stroke="#29404f"/>
+      <circle cx="19" cy="48.5" r="3.2" fill="#38e6ba"/><circle cx="30" cy="48.5" r="3.2" fill="#56dafa" opacity=".8"/><circle cx="41" cy="48.5" r="3.2" fill="#a3b1ff" opacity=".7"/>
+      <text x="386" y="51.8" fill="#95afbd" font-size="9.5" text-anchor="end" font-weight="600" letter-spacing=".8">DATA → MODEL → PRODUCT</text>
+
+      <!-- Data to product, with a four-stage flow visible even without animation. -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M190 101H222M304 132V146Q304 156 294 156H120Q110 156 110 166V178M190 203H222" stroke="#244b62" stroke-width="2.6"/>
+        <path class="flow" d="M190 101H222M304 132V146Q304 156 294 156H120Q110 156 110 166V178M190 203H222" stroke="url(#accent)" stroke-width="2.4"/>
+        <path d="M215 97l6 4-6 4M106 170l4 7 4-7M215 199l6 4-6 4" stroke="#80e7df" stroke-width="1.7"/>
+      </g>
+      <!-- Stage 1 -->
+      <g transform="translate(24 72)">
+        <rect width="166" height="60" rx="10" fill="url(#panel)" stroke="#37d9b7" stroke-opacity=".45"/>
+        <g transform="translate(13 14)" stroke="#6cf1d0" stroke-width="1.7" fill="none" stroke-linecap="round">
+          <ellipse cx="14" cy="5" rx="13" ry="5"/><path d="M1 5v20c0 3 6 5 13 5s13-2 13-5V5M1 15c0 3 6 5 13 5s13-2 13-5"/>
+        </g>
+        <text x="53" y="25" font-size="14" font-weight="700" fill="#f0f6fc">Ingest</text>
+        <text x="53" y="43" font-size="11" fill="#a8c0d0">Kafka · APIs</text>
+      </g>
+      <!-- Stage 2 -->
+      <g transform="translate(224 72)">
+        <rect width="166" height="60" rx="10" fill="url(#panel)" stroke="#56dafa" stroke-opacity=".5"/>
+        <g transform="translate(13 15)" stroke="#8adff6" stroke-width="1.8" stroke-linecap="round" fill="none">
+          <path d="M1 3h10l6 12h11M1 27h10l6-12M1 15h10"/>
+          <circle cx="1" cy="3" r="2.1" fill="#8adff6"/><circle cx="1" cy="15" r="2.1" fill="#8adff6"/><circle cx="1" cy="27" r="2.1" fill="#8adff6"/><circle cx="28" cy="15" r="2.4" fill="#fff" class="pulse delay"/>
+        </g>
+        <text x="53" y="25" font-size="14" font-weight="700" fill="#f0f6fc">Process</text>
+        <text x="53" y="43" font-size="11" fill="#a8c0d0">Spark · Airflow</text>
+      </g>
+      <!-- Stage 3 -->
+      <g transform="translate(24 178)">
+        <rect width="166" height="60" rx="10" fill="url(#panel)" stroke="#a3b1ff" stroke-opacity=".5"/>
+        <g transform="translate(12 13)" stroke="#a9b9ff" stroke-width="1.55" fill="#9dadff">
+          <path d="M4 5 15 17 4 29M15 17 26 5M15 17 26 29" fill="none"/>
+          <circle cx="4" cy="5" r="3"/><circle cx="4" cy="29" r="3"/><circle cx="15" cy="17" r="4" fill="#e0e4ff" class="pulse"/><circle cx="26" cy="5" r="3"/><circle cx="26" cy="29" r="3"/>
+        </g>
+        <text x="53" y="25" font-size="14" font-weight="700" fill="#f0f6fc">Learn</text>
+        <text x="53" y="43" font-size="11" fill="#a8c0d0">PyTorch · Keras</text>
+      </g>
+      <!-- Stage 4 -->
+      <g transform="translate(224 178)">
+        <rect width="166" height="60" rx="10" fill="url(#panel)" stroke="#38e6ba" stroke-opacity=".44"/>
+        <g transform="translate(12 16)" stroke="#72e9cd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <rect x="1" y="0" width="28" height="25" rx="3"/><path d="M2 6h26M5 19l6-5 5 2 8-7"/><circle cx="5" cy="3" r=".7" fill="#72e9cd"/><circle cx="9" cy="3" r=".7" fill="#72e9cd"/>
+        </g>
+        <text x="53" y="25" font-size="14" font-weight="700" fill="#f0f6fc">Deliver</text>
+        <text x="53" y="43" font-size="11" fill="#a8c0d0">FastAPI · React</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="998.5" height="324.5" rx="20" fill="none" stroke="#376171" stroke-width="1.5"/>
+</svg>

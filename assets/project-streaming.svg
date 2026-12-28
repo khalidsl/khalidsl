@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="125" viewBox="0 0 440 125" role="img" aria-labelledby="title desc">
+<title id="title">Streaming forecasting</title><desc id="desc">Stylized data streams entering Kafka and Spark, followed by a time-series forecast; not measured results.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1929"/><stop offset="1" stop-color="#123346"/></linearGradient><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b6d1dd" opacity=".13"/></pattern><clipPath id="c"><rect width="440" height="125" rx="11"/></clipPath><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}</style></defs>
+<g clip-path="url(#c)"><rect width="440" height="125" fill="url(#bg)"/><rect width="440" height="125" fill="url(#dots)"/><path d="M0 0V125" stroke="#a6b6ff" stroke-width="7"/>
+<g transform="translate(24 24)"><rect width="392" height="77" rx="9" fill="#112839" stroke="#41667d"/>
+<g fill="none" stroke="#4bc6d9" stroke-width="1.7" stroke-linecap="round"><path d="M16 20h26l8 8h30M16 38h64M16 56h26l8-8h30"/><g fill="#70e1ed"><circle cx="16" cy="20" r="2.5"/><circle cx="16" cy="38" r="2.5"/><circle cx="16" cy="56" r="2.5"/></g></g>
+<rect x="80" y="15" width="55" height="47" rx="7" fill="#1c3548" stroke="#62b1c7"/><text x="107.5" y="42" font-size="11" font-weight="700" fill="#d9edf2" text-anchor="middle">Kafka</text>
+<path d="M135 38h23" stroke="#6ccfda" stroke-width="1.6" stroke-dasharray="3 4"/>
+<rect x="158" y="15" width="55" height="47" rx="7" fill="#20354c" stroke="#99aef6"/><text x="185.5" y="42" font-size="11" font-weight="700" fill="#e1e8ff" text-anchor="middle">Spark</text>
+<path d="M213 38h22" stroke="#a6b6ff" stroke-width="1.6" stroke-dasharray="3 4"/>
+<g transform="translate(242 12)"><path d="M0 0V53H135M0 17H135M0 34H135" stroke="#37556a" stroke-width="1" fill="none"/><path d="M1 44l14-12 14 6 14-17 14 6 15-18 16 14" stroke="#70d9e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M88 23l14-10 12 6 10-13 11 6" stroke="#b1bbff" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round" fill="none"/><path d="M88 0v53" stroke="#a5b0fd" stroke-opacity=".5" stroke-dasharray="3 4"/></g>
+</g></g><rect x=".5" y=".5" width="439" height="124" rx="11" fill="none" stroke="#33576a"/>
+</svg>
