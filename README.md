@@ -3,12 +3,15 @@
 </p>
 
 <div align="center">
-  <strong>M2 Big Data &amp; Artificial Intelligence · Université Ibn Zohr</strong><br/>
-  Open to a final-year internship (PFE) from February 2027 · Agadir / Rabat, Morocco
+  <strong>Data Engineering · AI &amp; Machine Learning · Full-Stack Development</strong><br/>
+  M2 Big Data &amp; Artificial Intelligence · Université Ibn Zohr<br/>
+  <strong>Open to a PFE internship from February 2027</strong> · Agadir / Rabat, Morocco
   <br/><br/>
-  <a href="https://deep-learning-projects-one.vercel.app/"><strong>Explore my AI demo</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/khalid-salhi-8a1500255/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:khalidsalhi796@gmail.com"><strong>Contact me</strong></a>
+  <a href="https://deep-learning-projects-one.vercel.app/"><img src="./assets/action-demo.svg" height="38" alt="Explore AI demo"/></a>
+  <a href="https://www.linkedin.com/in/khalid-salhi-8a1500255/"><img src="./assets/action-linkedin.svg" height="38" alt="Visit my LinkedIn profile"/></a>
+  <a href="mailto:khalidsalhi796@gmail.com"><img src="./assets/action-email.svg" height="38" alt="Email me"/></a>
+  <br/><br/>
+  <a href="#featured-projects">Projects</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#experience--education">Experience &amp; education</a>
 </div>
 
 ## About me
@@ -22,7 +25,7 @@ I am a final-year Master's student in Big Data & AI at the Faculté des Sciences
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/project-vision.svg" alt="Illustration of images passing through a neural network to a classifier" width="100%"/><br/>
+      <a href="https://github.com/khalidsl/deep-learning-projects"><img src="./assets/project-vision.svg" alt="Explore the Deep Learning Projects source code" width="100%"/></a><br/>
       <h3>Deep Learning Projects</h3>
       Plant disease classification and waste sorting, with image upload and camera-based inference.<br/><br/>
       <strong>97.72% accuracy · 96.77% macro F1</strong><br/>
@@ -31,7 +34,7 @@ I am a final-year Master's student in Big Data & AI at the Faculté des Sciences
       <a href="https://github.com/khalidsl/deep-learning-projects"><strong>Source code</strong></a> · <a href="https://deep-learning-projects-one.vercel.app/"><strong>Live demo</strong></a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/project-api.svg" alt="Illustration of an image request to FastAPI returning JSON" width="100%"/><br/>
+      <a href="https://github.com/khalidsl/waste-model-api"><img src="./assets/project-api.svg" alt="Explore the Waste Classification API source code" width="100%"/></a><br/>
       <h3>Waste Classification API</h3>
       CNN inference service with health and prediction endpoints, CORS, and nine waste categories.<br/><br/>
       <strong>9 categories</strong><br/>
@@ -62,9 +65,9 @@ I am a final-year Master's student in Big Data & AI at the Faculté des Sciences
 
 | Project | Focus |
 | --- | --- |
-| [DevOps Pipeline](https://github.com/khalidsl/devops-intern-final) | Shell scripting, containerization, CI/CD, monitoring and an MLflow example. |
-| [Classical Image Segmentation](https://github.com/khalidsl/ProjetVisionParOrd-) | Computer vision experiments using OpenCV and scikit-image. |
-| [Release Note Sculptor](https://github.com/khalidsl/anna-release-sculptor) | React, simulated AI workflow and human review. |
+| [DevOps Pipeline](https://github.com/khalidsl/devops-intern-final) | Academic DevOps assessment: Docker, GitHub Actions, Grafana/Loki and an MLflow tracking example. |
+| [Classical Image Segmentation](https://github.com/khalidsl/ProjetVisionParOrd-) | Qualitative comparison of Otsu, K-means, Watershed and active contours using OpenCV and scikit-image. |
+| [Release Note Sculptor](https://github.com/khalidsl/anna-release-sculptor) | Human-in-the-loop Markdown release notes with React/Vite and simulated AI tool calls. |
 | [Tifaout Auto](https://tifaoutauto.ma/) | Multilingual automotive e-commerce platform. |
 
 ## Technical toolkit
